@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-TasteRay is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://api.tasteray.com/
+TasteRay provides an emotional‑AI recommendation API that suggests movies, TV series, books, games and more, explaining each pick with a natural‑language reason. Users can obtain up to three personalized recommendations per session, with options to expand for additional choices. The service offers a free playground without signup, and paid plans for higher usage. It targets entertainment enthusiasts and developers seeking AI‑driven content curation.
+
+**Areas:** Company · AI · Recommendation · Entertainment · API
+
+## TasteRay on APIs.io
+
+Everything profiled for TasteRay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tasteray-com/](https://apis.io/providers/tasteray-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [TasteRay Explain API](https://apis.io/apis/tasteray-com/tasteray-com-explain-api/) — The Explain API from TasteRay, for explain.
+- [TasteRay Recommend API](https://apis.io/apis/tasteray-com/tasteray-com-recommend-api/) — The Recommend API from TasteRay, for recommend.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [TasteRay Agentic Access](https://apis.io/agentic-access/tasteray-com/tasteray-com-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [ExplanationRequest](https://apis.io/schemas/tasteray-com/tasteray-com-explanation-request/)
+- [ExplanationResponse](https://apis.io/schemas/tasteray-com/tasteray-com-explanation-response/)
+- [RecommendationRequest](https://apis.io/schemas/tasteray-com/tasteray-com-recommendation-request/)
+- [RecommendationResponse](https://apis.io/schemas/tasteray-com/tasteray-com-recommendation-response/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [TasteRay Openapi Overlay](https://apis.io/overlays/tasteray-com/tasteray-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [TasteRay API Rules](https://apis.io/rules/tasteray-com/tasteray-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [TasteRay Domain Security](https://apis.io/security/tasteray-com/tasteray-com-domain-security/)
+- [TasteRay Vulnerability Disclosure](https://apis.io/security/tasteray-com/tasteray-com-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.tasteray.com/)
+- [Documentation](https://api.tasteray.com/docs)
+- [Security](https://www.tasteray.com/business/security)
+- [Terms of service](https://api.tasteray.com/terms)
+- [Privacy policy](https://api.tasteray.com/privacy)
+- [GitHub](https://github.com/tasteray)
+
+## API Evangelist rating
+
+**Kin Score 43.0** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 53.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 26.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 28.2** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tasteray-com/](https://apis.io/providers/tasteray-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for TasteRay: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tasteray-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
